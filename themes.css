@@ -1,0 +1,196 @@
+/* Semantic colors override the legacy layout layer in both appearances. */
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --page: #f5f6fb;
+  --surface: #ffffff;
+  --raised: #ffffff;
+  --soft: #eef0f6;
+  --code-surface: #f0f3f8;
+  --hover: #e9e5f5;
+  --active: #e8e0fc;
+  --text: #202438;
+  --secondary: #465067;
+  --muted: #555f75;
+  --subtle: #626c80;
+  --accent: #5b32b6;
+  --action: #6842c9;
+  --action-hover: #5732b2;
+  --on-action: #ffffff;
+  --line: #c7ccd9;
+  --control-border: #778298;
+  --focus: #6538c2;
+  --hero-surface: #ede7fa;
+  --hero-heading: #30204f;
+  --info-surface: #eee9fa;
+  --info-text: #543a82;
+  --success-surface: #e5f3eb;
+  --success-text: #16633f;
+  --warning-surface: #fff3d7;
+  --warning-text: #77500e;
+  --error-surface: #ffedf1;
+  --error-text: #a22640;
+  --toast-surface: #2b2540;
+  --toast-text: #ffffff;
+  --purple: var(--accent);
+  --purple-dark: var(--action-hover);
+  --lavender: var(--active);
+  --green: var(--success-text);
+  --shadow: 0 8px 30px #2024380a;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #111521;
+  --surface: #1a2130;
+  --raised: #222c3d;
+  --soft: #222b3d;
+  --code-surface: #121a29;
+  --hover: #2c3549;
+  --active: #30284c;
+  --text: #eef1fb;
+  --secondary: #d1d7e6;
+  --muted: #bdc6d9;
+  --subtle: #aab7cd;
+  --accent: #d0bfff;
+  --action: #7046ce;
+  --action-hover: #6840c6;
+  --on-action: #ffffff;
+  --line: #46536b;
+  --control-border: #8a9ab4;
+  --focus: #dbcaff;
+  --hero-surface: #231d39;
+  --hero-heading: #f0eaff;
+  --info-surface: #2a2440;
+  --info-text: #ded0ff;
+  --success-surface: #18372d;
+  --success-text: #9ae2bf;
+  --warning-surface: #3a2e19;
+  --warning-text: #f6d490;
+  --error-surface: #3e2231;
+  --error-text: #ffb5c4;
+  --toast-surface: #d0bfff;
+  --toast-text: #231d30;
+  --shadow: 0 10px 35px #00000026;
+}
+html, body { background: var(--page); color: var(--text); }
+body { min-width: 320px; }
+h1, h2, h3, h4, .metric-number, .activity-copy strong, .breadcrumbs strong, .profile strong { color: var(--text); }
+a, .brand, .brand span span, .text-button, .course-title:hover, .segment.active, .local-card .tiny, .sync-stats strong, .import-counts strong { color: var(--accent); }
+button, input, select, textarea { color: var(--text); }
+.sidebar, .topbar, .workspace-switch, .metric, .course-card, .panel, .module, .repo-layout, .file-view, .audit-check, .modal, .skip-link { background: var(--surface); color: var(--text); }
+.workspace-switch, .metric, .course-card, .panel, .module, .repo-layout, .modal, .sync-stats>div, .sync-file-list, .project-preview { border-color: var(--line); }
+.sidebar, .topbar, .profile, .segments, .card-bottom, .activity-item+.activity-item, .module-body, .lesson-row, .add-lesson, .metadata-item, .connection, .settings-list li, .page-footer, .modal-footer, .help-guide-content, .sync-file-list>div { border-color: var(--line); }
+.nav-separator { background: var(--line); }
+.workspace-switch small, .workspace-switch>svg, .nav-label, .nav-item, .breadcrumbs, .breadcrumbs svg, .searchbox, .searchbox kbd, .icon-button,
+.eyebrow, .subtitle, .hero p, .metric-label, .metric-footer, .metric-number small, .provider, .provider-mark, .course-meta, .progress-row,
+.activity-copy, .activity-copy small, .health-summary p, .health-line, .health-line .end, .page-footer, .local-card p, .profile small, .empty,
+.detail-meta, .module-summary, .module-description, .module summary>svg, .lesson-type, .field-hint, .field .field-hint, .form-note,
+.metadata-item, .file-view-head, .file-view-foot, .audit-check p, .note-card p, .note-card .note-date, .ring-center small, .connection small,
+.settings-grid p, .settings-list li, .modal-header p, .radio-choice small, .import-preview p, .modal details,
+.busy-content, .error-page p, .sync-stats span, .sync-status, .help-intro p, .help-search>span, .help-guide summary p, .help-guide summary small,
+.help-guide summary>svg, .help-guide-content li, .help-guide-content li::marker, .glossary-entry p, .feature-map p, .import-counts, .import-outline ul { color: var(--muted); }
+.overview-copy, .metadata-item strong, .field label, .help-location strong, .help-location, .import-outline p { color: var(--secondary); }
+.overview-copy h2, .progress-row strong, .ring-center, .tree-folder, .tree-head, .file-item, .file-content, .sync-file-list code, .import-outline summary { color: var(--text); }
+.nav-item:hover, .icon-button:hover, .help-term:hover, .btn:hover, .view-toggle button:hover, .file-item:hover { background: var(--hover); color: var(--accent); }
+.nav-item.active, .view-toggle button.active, .file-item.selected { background: var(--active); color: var(--accent); }
+.nav-count, .avatar, .workspace-initial, .course-symbol, .metric-icon, .module-number, .activity-icon, .github-logo, .help-guide-symbol { background: var(--info-surface); color: var(--info-text); }
+.metric:nth-child(2) .metric-icon, .course-card:nth-child(2) .course-symbol { background: var(--success-surface); color: var(--success-text); }
+.metric:nth-child(3) .metric-icon, .course-card:nth-child(3) .course-symbol { background: var(--warning-surface); color: var(--warning-text); }
+.metric:nth-child(4) .metric-icon, .course-card:nth-child(4) .course-symbol { background: var(--info-surface); color: var(--info-text); }
+.pill, .tag, .segment small, .section-head h2 .count { background: var(--soft); color: var(--secondary); border-color: var(--line); }
+.pill.progress { background: var(--info-surface); color: var(--info-text); }
+.pill.complete { background: var(--success-surface); color: var(--success-text); }
+.btn, .view-toggle button, .theme-toggle { background: var(--surface); color: var(--text); border-color: var(--control-border); }
+.btn.primary, .btn.primary:hover { background: var(--action); border-color: var(--action); color: var(--on-action); }
+.btn.primary:hover { background: var(--action-hover); border-color: var(--action-hover); }
+.btn.danger { color: var(--error-text); }
+.btn:disabled, button:disabled { opacity: 1; color: var(--muted); background: var(--soft); cursor: wait; }
+.view-toggle { border-color: var(--control-border); }
+.field input, .field textarea, .field select, .select-control, .import-preview input, .import-json, .radio-choice { background-color: var(--code-surface); color: var(--text); border-color: var(--control-border); }
+.field .code-input, .modal details pre { background: var(--code-surface); color: var(--text); }
+.select-control { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23818eaa' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+input[type="radio"], input[type="checkbox"] { accent-color: var(--action); }
+.searchbox input, .help-search input { background: transparent; color: var(--text); }
+input::placeholder, textarea::placeholder, .searchbox input::placeholder { color: var(--muted); opacity: 1; }
+.help-search label { background: var(--surface); color: var(--secondary); border-color: var(--control-border); }
+.local-card, .help-location { background: var(--soft); border-color: var(--line); }
+.hero, .help-intro { background: var(--hero-surface); border-color: var(--line); }
+.hero h2 { color: var(--hero-heading); }
+.hero h2 span, .hero .eyebrow { color: var(--accent); }
+.hero .btn, .help-intro .course-symbol { background: var(--surface); color: var(--accent); border-color: var(--control-border); }
+.repo-art, .floating-badge { background: var(--raised); color: var(--secondary); border-color: var(--line); }
+.repo-art-top, .art-tree, .art-tree .folder { color: var(--secondary); border-color: var(--line); }
+.art-dot { background: var(--control-border); }
+.orbit { border-color: var(--line); box-shadow: 0 0 0 32px #987bd510, 0 0 0 64px #987bd508; }
+.file-tree, .tree-head { background: var(--code-surface); border-color: var(--line); }
+.file-item svg, .tree-folder svg { color: currentColor; }
+.banner { background: var(--info-surface); color: var(--info-text); border-color: var(--line); }
+.banner p, .settings-grid .banner p { color: inherit; }
+.import-preview { background: var(--soft); border-color: var(--line); }
+.modal-warning, .missing-fields, .offline-banner { background: var(--warning-surface); color: var(--warning-text); border-color: var(--warning-text); }
+.modal-error { background: var(--error-surface); color: var(--error-text); border-color: var(--error-text); }
+.modal-success { background: var(--success-surface); color: var(--success-text); }
+.modal-success a { color: inherit; text-decoration: underline; }
+.modal-warning details, .modal-error details, .modal-success details { color: inherit; }
+.toast { background: var(--toast-surface); color: var(--toast-text); }
+.toast.error { background: var(--error-surface); color: var(--error-text); border: 1px solid var(--error-text); }
+.modal-overlay { background: #090d17b8; }
+.progress-track { background: var(--line); }
+.progress-fill, .segment.active:after { background: var(--action); }
+.health-donut { color: var(--accent); border-color: var(--line); border-top-color: var(--accent); border-right-color: var(--accent); }
+.health-line svg, .floating-badge svg, .audit-check>svg { color: var(--success-text); }
+.sync-status.added { color: var(--success-text); }
+.sync-status.updated { color: var(--accent); }
+.sync-status.conflict, .sync-status.stale { color: var(--warning-text); }
+.big-ring circle:first-child { stroke: var(--line); }
+.big-ring circle:last-child { stroke: var(--accent); }
+.settings-list li svg { color: var(--secondary); }
+.lesson-toggle { background: var(--surface); border-color: var(--control-border); color: var(--text); }
+.lesson-toggle.done { background: var(--action); border-color: var(--action); color: var(--on-action); }
+.bell:after { background: var(--accent); border-color: var(--surface); }
+.skeleton { background: var(--soft); }
+.empty { border-color: var(--control-border); }
+.empty h3 { color: var(--text); }
+::selection { background: var(--action); color: var(--on-action); }
+button:focus-visible, a:focus-visible, summary:focus-visible, input:focus, textarea:focus, select:focus { outline: 3px solid var(--focus); outline-offset: 3px; }
+.help-search label:focus-within { outline: 3px solid var(--focus); outline-offset: 3px; }
+.skip-link { color: var(--text); }
+
+/* Keep secondary task content readable instead of fading it with opacity. */
+.btn, .nav-item, .field label, .field input, .field textarea, .field select, .lesson-title, .module-title, .overview-copy, .help-guide-content li, .glossary-entry p, .feature-map p { font-size: .875rem; }
+.file-content, .file-item, .tree-folder, .field .code-input, .import-json { font-size: .8125rem; }
+.pill, .tag, .provider, .course-meta, .progress-row, .metric-label, .metric-footer, .module-summary, .module-description, .lesson-type, .activity-copy small, .metadata-item, .field-hint, .field .field-hint, .form-note, .page-footer, .connection small, .file-view-foot, .modal-header p, .radio-choice small { font-size: .75rem; }
+.text-button, .card-bottom button, .segment, .activity-copy, .help-location, .import-preview p, .modal details { font-size: .8125rem; }
+.course-card h3 { font-size: 1rem; }
+.help-guide-content li { line-height: 1.9; }
+
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 7px 10px; border: 1px solid var(--control-border); border-radius: 8px; font-size: .8125rem; white-space: nowrap; }
+.theme-toggle>svg { width: 17px; height: 17px; }
+.theme-toggle:hover { background: var(--hover); }
+.theme-switch-track { position: relative; display: inline-block; width: 32px; height: 18px; background: var(--soft); border: 1px solid var(--control-border); border-radius: 20px; }
+.theme-switch-thumb { position: absolute; width: 12px; height: 12px; top: 2px; left: 2px; border-radius: 50%; background: var(--secondary); }
+[data-theme="dark"] .theme-switch-track { background: var(--action); border-color: var(--accent); }
+[data-theme="dark"] .theme-switch-thumb { left: 16px; background: var(--on-action); }
+.theme-sun, [data-theme="dark"] .theme-moon { display: none; }
+[data-theme="dark"] .theme-sun { display: inline-block; }
+.topbar-right { gap: 14px; }
+@media (max-width: 1100px) {
+  .theme-label { display: none; }
+  .topbar-right { gap: 10px; }
+}
+@media (max-width: 680px) {
+  .topbar { height: auto; min-height: 102px; padding: 10px 18px; display: grid; grid-template-columns: 32px 1fr; gap: 8px 10px; }
+  .mobile-menu { grid-column: 1; grid-row: 1; }
+  .breadcrumbs { grid-column: 2; grid-row: 1; }
+  .topbar-right { grid-column: 1 / -1; grid-row: 2; width: 100%; justify-content: space-between; gap: 10px; }
+  .searchbox { display: flex; flex: 1; min-width: 0; }
+  .searchbox input { width: 100%; font-size: .875rem; }
+  .searchbox kbd { display: none; }
+  .theme-toggle { min-height: 40px; padding: 6px 8px; gap: 6px; }
+  .topbar-right>.icon-button { min-width: 32px; min-height: 40px; }
+  .field input, .field textarea, .field select, .help-search input { font-size: 1rem; }
+  .field .code-input { font-size: .875rem; }
+}
+@media (forced-colors: active) {
+  .theme-toggle, .theme-switch-track, .lesson-toggle { border-color: ButtonText; }
+  .theme-switch-thumb { background: ButtonText; forced-color-adjust: none; }
+}
